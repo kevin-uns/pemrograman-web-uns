@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, intial-scale=1.0">
+    <link rel="stylesheet" href="index.css">
+    <title>Universitas Sebelas Maret</title>
+</head>
+
+<div class="container">
+    <header>
+        <img src="D:\KULIAH\SEMESTER 2\PEMROGRAMAN WEB\PERTEMUAN 2\MODUL & PRAKTIKUM\PRAKTIKUM\uns.jpg">
+        <h1> Selamat Datang Di Univeritas Sebelas Maret by Kevin Fata Zacky</h1>
+    </header>
+<h2>Daftar Fakultas dan Program Studi</h2>
+<table>
+    <thead>
+        <tr>
+            <th>No</th>
+            <th>Fakultas</th>
+            <th>Program Studi</th>
+            </tr>
+</thead>
+<tbody>
+    <tr>
+        <td>1</td>
+        <td>Fakultas</td>
+        <td>Matematika, Fisika, Kimia, Biologi, Farmasi, Statitiska, Ilmu Lingkungan</td>
+    </tr>
+    <tr>
+        <td>2</td>
+        <td>Fakultas Teknik (FT)</td>
+        <td>Teknik Sipil, Arsitektur, Teknik Mesin, Teknik Industri, Teknik Kimia, Teknik Elektro, Perancangan Wilayah dan Kota</td>
+    </tr>
+    <tr>
+        <td>3</td>
+        <td>Fakultas Ekonomi dan Bisnis</td>
+        <td>manajemen, Akuntasi, Ekonomi Pembangunan, Bisnis Digital</td>
+    </tr>
+</tbody>
+</table>
+
+<a href="https://uns.ac.id/id/informasi-akademi/daftar-program-studi?" target="_blank" class="btn-resmi">
+Lihat Fakultas & Prodi Selengkapnya
+</a>
+<h2> Daftar kampus PSDKU / Cabang UNS</h2>
+<div class="daftar_kampus">
+    <ul>
+    <li><a href="https://pgsdkebumen.fkip.uns.ac.id/" target="_blank">Kampus UNS Kebumen</a></li>
+    <li><a href="https://vokasi.uns.ac.id/teknik-informatika-psdku-madiun/" target="_blank">Kampus UNS PSDKU Kampus Madiun</a></li>
+</ul>
+</div>
+
+<div class="form-section">
+    <h2>Buku Tamu Mahasiswa</h2>
+    <form name="myForm" onsubmit="SambutUser(event)">
+            <label for="nama_input" style="display:block; margin-bottom:10px"> Masukan Nama Anda</label>
+            <input type="text" id="nama_input" name="nama" placeholder="Contoh: Kevin Fata Zacky" required>
+            <button type="submit">Masuk</button>
+        </form>
+    </div>
+</div>
+<div id="popup" class="popup"></div>
+<div class="popup-content"></div>
+        <span class="close" onclick="tutupPopup()">&times;</span>
+        <p id="pesan_sambutan"></p>
+        </div>
+    </div>
+</html>
